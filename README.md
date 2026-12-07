@@ -14,46 +14,6 @@ Welcome to my GitHub! I'm a Computer Science Engineering student documenting my 
 
 ---
 
-## 🎓 My First Semester Journey
-
-My first semester was the beginning of my engineering journey. I explored programming, electronics and practical applications of technology.
-
-### Programming
-- Learned C programming.
-- Practiced college-provided coding problems on CodeTantara.
-- Completed C++ fundamentals.
-
-### IoT & Hardware Experiments
-
-1. **Traffic Light Simulator** – Arduino-based traffic light simulation.
-2. **Ultrasonic Distance Measurement** – Distance measurement using an ultrasonic sensor.
-3. **Raspberry Pi Distance Measurement** – Distance measurement using Raspberry Pi and an ultrasonic sensor.
-4. **Servo Motor Control** – Servo motor experiments using Raspberry Pi.
-
-### Key Learnings
-- Programming fundamentals
-- Basic electronics
-- Sensors and hardware interfacing
-- Arduino and Raspberry Pi
-- Introduction to IoT
-
----
-
-## ❄️ Winter Coding Journey 2026
-
-I'm using my winter vacation to strengthen my programming fundamentals and problem-solving skills.
-
-My focus:
-- C++ programming
-- Data Structures & Algorithms
-- Daily coding practice
-- Logical thinking and problem-solving
-- Consistent documentation of my progress
-
-I regularly upload my coding questions and solutions to GitHub to track my improvement.
-
----
-
 ## 🚀 Projects
 
 ### Campus Lost & Found Network
